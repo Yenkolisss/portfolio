@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Рустам Кашапов — портфолио студента</title>
-  <meta name="description" content="Портфолио студента ГУАП: учебные проекты по информатике, навыки и контакты.">
+  <title>Кашапов Рустам — сайт-визитка студента ГУАП</title>
+  <meta name="description" content="Сайт-визитка студента ГУАП группы 4616, программа «Прикладной искусственный интеллект и наука о данных».">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -21,78 +21,119 @@
       </button>
       <nav class="nav" id="menu">
         <a href="#home">Главная</a>
-        <a href="#about">Обо мне</a>
-        <a href="#portfolio">Портфолио</a>
+        <a href="#program">Программа</a>
+        <a href="#skills">Навыки и планы</a>
         <a href="#contacts">Контакты</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Главная -->
+    <!-- 1. Краткая информация о себе -->
     <section class="hero" id="home">
       <div class="container hero__inner">
         <div class="hero__text">
           <p class="hero__tag">Студент ГУАП · 1 курс</p>
-          <h1>Учусь делать понятные и&nbsp;аккуратные цифровые продукты</h1>
-          <p class="hero__lead">Привет! Я Рустам. Здесь собраны мои учебные проекты первого семестра: от заметок в Obsidian и канбан-доски до первых сайтов на HTML и CSS.</p>
-          <a href="#portfolio" class="btn">Смотреть работы</a>
+          <h1>Кашапов Рустам Маратович</h1>
+          <ul class="facts">
+            <li><span>Группа</span>4616</li>
+            <li><span>Направление</span>09.03.03 «Прикладная информатика»</li>
+            <li><span>Программа</span>«Прикладной искусственный интеллект и&nbsp;наука о&nbsp;данных»</li>
+          </ul>
+          <p class="hero__lead">Привет! Это моя визитка: кто я, почему выбрал эту программу и кем хочу стать.</p>
+          <a href="#program" class="btn">Узнать обо мне</a>
           <a href="#contacts" class="btn btn--ghost">Написать мне</a>
         </div>
         <img class="hero__art" src="img/hero.svg" alt="Иллюстрация: окно редактора кода" width="420" height="320">
       </div>
     </section>
 
-    <!-- Обо мне -->
-    <section class="section" id="about">
-      <div class="container about">
-        <figure class="about__photo">
-          <picture>
-            <source type="image/webp"
-                    srcset="img/about-board-480.webp 480w, img/about-board-full.webp 910w"
-                    sizes="(max-width: 768px) 100vw, 45vw">
-            <img src="img/about-board-full.webp" alt="Моя канбан-доска проекта «Учебный планер» в Kaiten" width="910" height="792" loading="lazy">
-          </picture>
-          <figcaption>Моя доска проекта в Kaiten — так я планирую работу</figcaption>
-        </figure>
-        <div class="about__text">
-          <h2>Обо мне</h2>
-          <p>Я учусь на первом курсе Санкт-Петербургского государственного университета аэрокосмического приборостроения. В IT меня больше всего привлекает момент, когда идея из головы превращается в работающую вещь, которой может пользоваться другой человек.</p>
-          <p>В этом семестре я научился вести базу знаний в Obsidian, планировать проект по методу Kanban, обрабатывать данные в таблицах и оформлять отчёты по ГОСТ. Этот сайт я сверстал вручную: без конструктора, чтобы разобраться, как устроены меню, сетка и формы.</p>
-          <p>Сейчас хочу подтянуть JavaScript и Git, а к концу года сделать небольшое веб-приложение для учёбы.</p>
-          <ul class="skills">
-            <li><img src="img/icon-code.svg" alt="" width="24" height="24">HTML, CSS, основы JS</li>
-            <li><img src="img/icon-notes.svg" alt="" width="24" height="24">Obsidian, Markdown</li>
-            <li><img src="img/icon-board.svg" alt="" width="24" height="24">Kaiten, Kanban</li>
-            <li><img src="img/icon-doc.svg" alt="" width="24" height="24">Отчёты по ГОСТ</li>
-          </ul>
+    <!-- 2 и 3. Программа и выбор -->
+    <section class="section" id="program">
+      <div class="container">
+        <h2>Программа и мой выбор</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="img/icon-cap.svg" alt="" width="40" height="40">
+            <h3>Как я понимаю программу</h3>
+            <p>Для меня «Прикладной искусственный интеллект и наука о данных» — это программа о том, как превращать данные в решения. Нас учат не только программировать, но и собирать, очищать и анализировать данные, строить модели машинного обучения и встраивать их в настоящие информационные системы.</p>
+            <p>Слово «прикладной» здесь главное: ИИ нужен не сам по себе, а чтобы решать задачи бизнеса, медицины, транспорта, образования. Самым интересным мне кажется анализ данных и компьютерное зрение — там результат работы модели сразу видно.</p>
+          </article>
+          <article class="card">
+            <img src="img/icon-target.svg" alt="" width="40" height="40">
+            <h3>Почему я выбрал эту программу</h3>
+            <p>Искусственный интеллект за последние годы стал частью обычной жизни: рекомендации, переводчики, голосовые помощники, нейросети для текста и картинок. Мне захотелось понять, как это устроено внутри, а не только пользоваться готовым.</p>
+            <p>Ещё в школе мне нравилась информатика и задачи, где нужно найти закономерность. Анализ данных соединяет программирование и математику, а специалисты по данным сейчас нужны почти в каждой отрасли — это хорошая перспектива для работы.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Портфолио -->
-    <section class="section section--alt" id="portfolio">
+    <!-- 4, 5, 6. Планы, навыки, достижения -->
+    <section class="section section--alt" id="skills">
       <div class="container">
-        <h2>Портфолио</h2>
-        <p class="section__lead">Скриншоты моих лабораторных работ по информатике. Нажми на работу, чтобы открыть её крупнее.</p>
+        <h2>Навыки и планы</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img src="img/icon-chart.svg" alt="" width="40" height="40">
+            <h3>Профессиональные планы</h3>
+            <p>После университета хочу работать аналитиком данных или ML-инженером: искать в данных полезные закономерности и строить модели, которые помогают людям принимать решения.</p>
+            <ul class="list">
+              <li><b>Ближайший год:</b> уверенно освоить Python, SQL и библиотеки pandas и NumPy.</li>
+              <li><b>2–3 курс:</b> разобраться в машинном обучении, сделать свои проекты и попасть на стажировку.</li>
+              <li><b>В перспективе:</b> работать в IT-компании над продуктами с ИИ.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <img src="img/icon-ai.svg" alt="" width="40" height="40">
+            <h3>Интересы в IT</h3>
+            <p>Больше всего меня интересуют машинное обучение, анализ и визуализация данных, нейросети. Хочу научиться работать с большими наборами данных и обучать свои модели, а не только пользоваться готовыми.</p>
+            <p>Пока у меня нет опыта в профильных кружках и курсах до поступления: я только начинаю путь в IT и делаю первые шаги на учебных проектах.</p>
+          </article>
+        </div>
+
+        <h3 class="subhead">Что я уже умею</h3>
+        <ul class="skills">
+          <li><img src="img/icon-code.svg" alt="" width="24" height="24">Основы Python, HTML и CSS</li>
+          <li><img src="img/icon-chart.svg" alt="" width="24" height="24">Расчёты и диаграммы в таблицах</li>
+          <li><img src="img/icon-notes.svg" alt="" width="24" height="24">Obsidian и Markdown</li>
+          <li><img src="img/icon-board.svg" alt="" width="24" height="24">Kaiten и метод Kanban</li>
+          <li><img src="img/icon-doc.svg" alt="" width="24" height="24">Отчёты по ГОСТ</li>
+          <li><img src="img/icon-book.svg" alt="" width="24" height="24">Git и GitHub (начальный уровень)</li>
+        </ul>
+
+        <h3 class="subhead">Мои учебные проекты</h3>
+        <p class="section__lead">Работы первого семестра в ГУАП. Нажми на работу, чтобы открыть её крупнее.</p>
         <div class="gallery">
+          <a class="gallery__item" href="img/about-board-full.webp">
+            <img src="img/about-board-480.webp" srcset="img/about-board-480.webp 480w, img/about-board-full.webp 910w" sizes="(max-width: 600px) 100vw, 50vw" alt="Канбан-доска проекта в Kaiten" width="480" height="418" loading="lazy">
+            <span>Планирование проекта в Kaiten</span>
+          </a>
           <a class="gallery__item" href="img/work-obsidian-full.webp">
             <img src="img/work-obsidian-480.webp" srcset="img/work-obsidian-480.webp 480w, img/work-obsidian-full.webp 830w" sizes="(max-width: 600px) 100vw, 50vw" alt="Конспект в Obsidian" width="480" height="351" loading="lazy">
-            <span>Конспект в Obsidian</span>
-          </a>
-          <a class="gallery__item" href="img/work-graph-full.webp">
-            <img src="img/work-graph-480.webp" srcset="img/work-graph-480.webp 480w, img/work-graph-full.webp 573w" sizes="(max-width: 600px) 100vw, 50vw" alt="Граф связей заметок" width="480" height="529" loading="lazy">
-            <span>Граф связей заметок</span>
+            <span>База знаний в Obsidian</span>
           </a>
           <a class="gallery__item gallery__item--fit" href="img/work-chart-full.webp">
             <img src="img/work-chart-480.webp" srcset="img/work-chart-480.webp 480w, img/work-chart-full.webp 960w" sizes="(max-width: 600px) 100vw, 50vw" alt="Диаграмма средних баллов в таблице" width="480" height="152" loading="lazy">
-            <span>Диаграммы в электронной таблице</span>
+            <span>Анализ данных в таблице</span>
           </a>
           <a class="gallery__item" href="img/work-vscode-full.webp">
             <img src="img/work-vscode-480.webp" srcset="img/work-vscode-480.webp 480w, img/work-vscode-full.webp 960w" sizes="(max-width: 600px) 100vw, 50vw" alt="Первый сайт в VS Code" width="480" height="301" loading="lazy">
             <span>Первый сайт в VS Code</span>
           </a>
         </div>
+
+        <article class="card card--wide">
+          <img src="img/icon-trophy.svg" alt="" width="40" height="40">
+          <h3>Достижения и мероприятия</h3>
+          <p>Профильных достижений — олимпиад, хакатонов, сертификатов — у меня пока нет: я только начинаю свой путь в IT. В ближайшее время планирую:</p>
+          <ul class="list">
+            <li>пройти онлайн-курс по Python и анализу данных и получить сертификат;</li>
+            <li>поучаствовать в студенческом хакатоне или конкурсе проектов в команде;</li>
+            <li>посещать открытые лекции и мероприятия IT-компаний для студентов ГУАП.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -101,7 +142,7 @@
       <div class="container contacts">
         <div>
           <h2>Контакты</h2>
-          <p>Открыт к учебным проектам, хакатонам и командной работе. Напиши через форму или свяжись напрямую.</p>
+          <p>Буду рад учебным проектам, хакатонам и командной работе. Напиши через форму или свяжись напрямую.</p>
           <p class="contacts__line"><img src="img/icon-phone.svg" alt="" width="22" height="22"><a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
           <p class="contacts__line"><img src="img/icon-mail.svg" alt="" width="22" height="22"><a href="mailto:example@mail.ru">example@mail.ru</a></p>
         </div>
@@ -125,7 +166,7 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© 2026 Рустам Кашапов. Сайт-портфолио сверстан вручную.</p>
+      <p>© 2026 Кашапов Рустам, гр. 4616, ГУАП</p>
       <div class="footer__contacts">
         <a href="tel:+79991234567">+7 (999) 123-45-67</a>
         <a href="mailto:example@mail.ru">example@mail.ru</a>

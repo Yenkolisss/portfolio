@@ -89,6 +89,22 @@ p + p { margin-top: 12px; }
 .skills { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
 .skills li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--bg-alt); border-radius: 10px; font-size: .95rem; }
 
+/* Факты о себе на главном экране */
+.facts { list-style: none; display: grid; gap: 8px; margin-bottom: 16px; }
+.facts li { display: grid; grid-template-columns: 120px 1fr; gap: 12px; font-weight: 600; }
+.facts span { color: var(--muted); font-weight: 400; }
+
+/* Карточки разделов */
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 32px; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 28px; box-shadow: 0 4px 14px rgba(28, 35, 51, .06); }
+.card > img { margin-bottom: 12px; }
+.card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+.card--wide { margin-top: 32px; }
+.list { margin: 12px 0 0 20px; display: grid; gap: 6px; }
+.subhead { font-size: 1.35rem; margin: 8px 0 16px; }
+.section--alt .skills { grid-template-columns: repeat(3, 1fr); margin: 0 0 32px; }
+.section--alt .skills li { background: #fff; }
+
 /* ===== Галерея: CSS Grid, 2 колонки на компьютере и планшете → 1 на телефоне ===== */
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .gallery__item {
@@ -150,7 +166,9 @@ p + p { margin-top: 12px; }
   .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
 
   .hero { padding: 40px 0; }
-  .hero__inner, .about, .contacts { grid-template-columns: 1fr; }
+  .hero__inner, .about, .contacts, .cards { grid-template-columns: 1fr; }
+  .section--alt .skills { grid-template-columns: 1fr 1fr; }
+  .card { padding: 20px; }
   .hero__art { max-width: 300px; }
   .section { padding: 48px 0; }
   .footer__inner { flex-direction: column; text-align: center; }
@@ -158,6 +176,7 @@ p + p { margin-top: 12px; }
 
 @media (max-width: 600px) {
   .gallery { grid-template-columns: 1fr; }
-  .skills { grid-template-columns: 1fr; }
+  .skills, .section--alt .skills { grid-template-columns: 1fr; }
+  .facts li { grid-template-columns: 1fr; gap: 0; }
   .btn { width: 100%; text-align: center; }
 }
